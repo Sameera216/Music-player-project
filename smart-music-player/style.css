@@ -1,0 +1,35 @@
+body {
+  font-family: Arial;
+  background: #f0f0f0;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  color: #333;
+}
+
+audio {
+  margin-top: 20px;
+  width: 80%;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 30px;
+}
+
+li {
+  background: #fff;
+  margin: 10px auto;
+  width: 60%;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+li:hover {
+  background: #d3eaff;
+}
